@@ -1,0 +1,19 @@
+Neural Reducer | Darcy flow
+
+The NR solver, inference code and model weights in this distribution are
+released under the Apache License, Version 2.0. See LICENSE.
+
+The continuous permeability and two vertical wall traces are adapted from
+the public Darcy benchmark of W. Ouyang, Y. Shin, S.-W. Liu and L. Lu,
+Nature Computational Science 6, 417-429 (2026).
+https://doi.org/10.1038/s43588-026-00974-2
+https://github.com/lu-group/noem/tree/35d69741627427e96e37d18e506ef420e25e4be1
+The upstream distribution includes the Apache License, Version 2.0.
+
+Modified files in this distribution:
+  data/continuous_K.csv: reshape the central field and add the unit exterior.
+  data/continuous_walls.csv and data/contrast_walls.csv: interpolate the
+  horizontal edges, subtract the boundary mean and store all four edges.
+See data/README.md for exact transformations and original file checksums.
+
+No upstream solver code, model weights or solution fields are included.
